@@ -1,0 +1,6 @@
+{
+  "name": "AITest Lab",
+  "description": "A multi-view testing dashboard for AI applications, allowing simultaneous preview of different processing modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
